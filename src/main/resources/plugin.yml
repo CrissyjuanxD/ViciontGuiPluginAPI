@@ -3,4 +3,16 @@ main: com.crissyjuanxd.viciontguiplugin.ViciontGuiPlugin
 version: ${project.version}
 api-version: 1.21
 author: CrissyjuanxD
-description: Motor genérico de GUIs cliente-servidor para el mod ViciontGuis. No incluye lógica de contenido — eso lo aporta el plugin que dependa de este.
+description: Motor de guis del mod ViciontGuis. Guarda y reparte las guis, teclas y variables; el contenido lo ponen los plugins que lo usan o el editor del mod.
+
+commands:
+  viciontguis:
+    description: Abre la interfaz de ViciontGuis
+    usage: /viciontguis [abrir|cerrar|evento|var|item|texto|editartexto|quitartexto|recargar]
+    permission: viciontguis.editor
+    aliases: [vguis]
+
+permissions:
+  viciontguis.editor:
+    description: Abrir la interfaz del mod y cambiar cualquier gui
+    default: op
