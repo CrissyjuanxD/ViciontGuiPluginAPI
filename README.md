@@ -5,6 +5,8 @@ Plugin que mueve las guis del mod **ViciontGuis**. Guarda y reparte las guis, la
 - Paper 1.21.11, Java 21.
 - Mod y plugin van juntos: usa la misma versión grande en los dos (2.0.0 con 1.21.11-2.0.0).
 
+**Descargar:** [ViciontGuiPlugin-2.0.0.jar](https://github.com/CrissyjuanxD/ViciontGuiPluginAPI/raw/master/descargas/ViciontGuiPlugin-2.0.0.jar) (plugin) y [viciontguis-1.21.11-2.0.0.jar](https://github.com/CrissyjuanxD/viciontguis/raw/1.21.11/descargas/viciontguis-1.21.11-2.0.0.jar) (mod)
+
 ## La interfaz
 
 `/viciontguis` (o `/vguis`) la abre. También hay un botón en el menú de pausa. Solo para op o con el permiso `viciontguis.editor`.
